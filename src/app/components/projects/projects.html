@@ -1,0 +1,18 @@
+<section class="projects-container">
+  <h2>Mis Proyectos</h2>
+   <div class="grid">
+    @for(item of misProyectos; track item.nombre){
+        @if(item.activo){
+            <div class="card">
+            <img [src]="item.imagen" alt="">
+            <h3>{{ item.nombre }}</h3>
+            <p>{{ item.descripcion }}</p>
+            <small>{{item.lenguajes}}</small>
+            @if (item.link) { 
+                <a [href]="item.link" target="_blank" class="btn-proyecto">Ver Proyecto</a>
+            }
+            </div>
+        }
+    }
+   </div>
+</section>
